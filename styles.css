@@ -13,7 +13,7 @@ body{
   margin:0;
   background:var(--bg);
   color:var(--text);
-  font-family: Courier New ;
+  font-family: "Times New Roman", Times, serif;
   line-height:1.6;
 }
 header{
