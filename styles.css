@@ -1,7 +1,7 @@
 :root{
-  --text:#BB0051;
-  --bg:#FFF5F9;
-  --shadow:#FFF5F9;
+  --text:#260317;
+  --bg:#B7C2A1;
+  --shadow:#F0DFEA;
   box-sizing:border-box;
   padding-top:env(safe-area-inset-top,0px);
   padding-bottom:env(safe-area-inset-bottom,0px);
