@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Digital Art Commissions</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="logo">Your Name</div>
+  <nav>
+    <ul>
+      <li><a href="#home" data-view="home">Home</a></li>
+      <li><a href="#gallery" data-view="gallery">Gallery</a></li>
+      <li><a href="#prices" data-view="prices">Prices</a></li>
+      <li><a href="#contact" data-view="contact">Contact Me</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="view" id="view-home">
+    <div class="hero">
+      <div>
+        <h1>Hi, I’m Your Name!</h1>
+        <p>I’m a digital artist who loves bringing characters, worlds and ideas to life. From portraits to full illustrations, I create art that is colourful, expressive and made just for you.</p>
+        <p>My commissions are currently <strong>open</strong>. Take a look at my gallery, check my prices, and let’s make something wonderful together.</p>
+        <a class="btn" href="#gallery">See my work</a>
+        <a class="btn" href="#contact">Commission me</a>
+      </div>
+      <!-- Replace src with your own photo, e.g. src="photo.jpg" -->
+      <img alt="Photo of the artist" src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 700'%3E%3Crect width='600' height='700' fill='%23FFF5F9'/%3E%3Ccircle cx='300' cy='270' r='110' fill='none' stroke='%23BB0051' stroke-width='8'/%3E%3Cpath d='M110 620c20-130 100-200 190-200s170 70 190 200' fill='none' stroke='%23BB0051' stroke-width='8'/%3E%3Ctext x='300' y='670' text-anchor='middle' font-family='Georgia,serif' font-size='28' fill='%23BB0051'%3EYour photo here%3C/text%3E%3C/svg%3E">
+    </div>
+  </section>
+
+  <section class="view" id="view-gallery">
+    <h2>Gallery</h2>
+    <p>A selection of my recent digital artwork.</p>
+    <div class="grid">
+      <div class="tile">Artwork 1</div>
+      <div class="tile">Artwork 2</div>
+      <div class="tile">Artwork 3</div>
+      <div class="tile">Artwork 4</div>
+      <div class="tile">Artwork 5</div>
+      <div class="tile">Artwork 6</div>
+    </div>
+  </section>
+
+  <section class="view" id="view-prices">
+    <h2>Prices</h2>
+    <p>All prices are examples. Change them to match your own commission rates.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Headshot</h3>
+        <div class="price">$25</div>
+        <ul><li>Shoulders-up portrait</li><li>Flat colour</li><li>Simple background</li></ul>
+      </div>
+      <div class="card">
+        <h3>Half Body</h3>
+        <div class="price">$45</div>
+        <ul><li>Waist-up illustration</li><li>Full shading</li><li>Colour background</li></ul>
+      </div>
+      <div class="card">
+        <h3>Full Body</h3>
+        <div class="price">$70</div>
+        <ul><li>Full character</li><li>Full shading</li><li>Detailed background</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="view" id="view-contact">
+    <h2>Contact Me</h2>
+    <p>Interested in a commission? Send me a message with your idea, references and preferred size, and I’ll get back to you soon.</p>
+    <ul class="contact-list">
+      <li>Email: <a href="mailto:you@example.com">you@example.com</a></li>
+      <li>Instagram: <a href="#contact">@yourhandle</a></li>
+      <li>Twitter / X: <a href="#contact">@yourhandle</a></li>
+    </ul>
+    <a class="btn" href="mailto:you@example.com">Send an email</a>
+  </section>
+</main>
+
+<footer>© 2026 Your Name. All artwork is my own.</footer>
+
+<script>
+(function(){
+  var names=["home","gallery","prices","contact"];
+  function show(){
+    var h=(location.hash||"").replace("#","");
+    if(names.indexOf(h)<0)h="home";
+    names.forEach(function(n){
+      document.getElementById("view-"+n).classList.toggle("show",n===h);
+    });
+    document.querySelectorAll("nav a").forEach(function(a){
+      a.classList.toggle("active",a.dataset.view===h);
+    });
+    window.scrollTo(0,0);
+  }
+  window.addEventListener("hashchange",show);
+  show();
+})();
+</script>
+</body>
+</html>
