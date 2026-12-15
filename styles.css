@@ -124,7 +124,35 @@ p{
 .grid{
   display:grid;
   grid-template-columns:repeat(auto-fill,minmax(240px,1fr));
-  gap:20px;margin-top:28px;
+  gap:20px;
+  margin-top:28px;
+}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(240px,1fr));
+  gap:20px;
+  margin-top:28px;
+  align-items:start;
+}
+.card{
+  border:2px solid var(--text);
+  border-radius:18px;
+  padding:20px;
+  background:var(--bg);
+  box-shadow:0 8px 24px var(--bg);
+}
+.card h3{
+  margin:0 0 8px;
+  font-size:1.2rem;
+}
+.card .price{
+  font-size:1.2rem;
+  font-weight:bold;
+  margin:0 0 12px;
+}
+.card ul{
+  margin:0;
+  padding-left:18px;
 }
 .tile{
   aspect-ratio:1/1;
@@ -146,7 +174,6 @@ p{
   height:100%;
   object-fit:cover;
   display:block;
-}
 }
 .card{
   border:2px solid var(--text);
